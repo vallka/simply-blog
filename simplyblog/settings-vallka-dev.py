@@ -5,7 +5,8 @@ SECRET_KEY = os.environ['SECRET_KEY']
 ALLOWED_HOSTS = ['*']
 
 # Local PostgreSQL, the password comes from %APPDATA%\postgresql\pgpass.conf
-# DB_PORT=5433 is the LIVE database through ssh -L 5433:127.0.0.1:5432 vpn (for scan_pp)
+# DB_PORT=5433 = the LIVE database through ssh -L 5433:127.0.0.1:5432 vpn
+# (rarely needed: photos go through tools/imagekit_uploader.py now)
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',

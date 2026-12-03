@@ -20,15 +20,9 @@ dependencies = [
 ]
 
 [dependency-groups]
-# Local only: the debug toolbar, and the photo commands that run on the PC
-# (scan_pp).
+# Local only. Photo uploads: tools/imagekit_uploader.py (own inline deps).
 dev = [
     "django-debug-toolbar",
-    "exif",
-    "imagekitio>=3.2,<4",
-    "iptcinfo3",
-    "pcloud>=1.2,<2",
-    "python-dateutil",
 ]
 
 [tool.uv]
