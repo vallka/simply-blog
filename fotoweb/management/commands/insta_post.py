@@ -10,6 +10,7 @@ from django.conf import settings
 from django.db import connections
 from django.db.models import Q,Func
 from django.db.models.functions import Now
+from django.utils import timezone
 
 from fotoweb.models import *
 
@@ -74,7 +75,7 @@ class Command(BaseCommand):
         n = 1  # Number of random images you want to select
 
         if datetime.now().hour==20:
-            end_date = datetime.now() - timedelta(days=365*2)
+            end_date = timezone.now() - timedelta(days=365*2)
             print (end_date)
 
             images = Image.objects.filter(
